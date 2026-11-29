@@ -1,6 +1,6 @@
 
 const products = [
-  {id:1,name:"Pulse Wireless Headphones",category:"Audio",price:129,image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85",badge:"Bestseller",description:"Immersive sound"},
+  {id:1,name:"Pulse Wireless Headphones",category:"Audio",price:129,image:"https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=900&q=85",badge:"Bestseller",description:"Immersive sound"},
   {id:2,name:"Studio Sound Buds",category:"Audio",price:79,image:"https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85",badge:"New",description:"Pocket-sized audio"},
   {id:3,name:"Orbit Smart Watch",category:"Wearables",price:189,image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",badge:"Popular",description:"Smart everyday style"},
   {id:4,name:"Power Bank",category:"Accessories",price:49,image:"https://images.unsplash.com/photo-1609592806596-b43bada3f6b5?auto=format&fit=crop&w=900&q=85",badge:"",description:"Power on the go"},
